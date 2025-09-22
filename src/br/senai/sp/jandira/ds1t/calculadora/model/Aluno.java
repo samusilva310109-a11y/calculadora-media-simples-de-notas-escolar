@@ -2,7 +2,7 @@ package br.senai.sp.jandira.ds1t.calculadora.model;
 
 import java.util.Scanner;
 
-public class Calculadora {
+public class Aluno {
     String nomeDoAluno;
     double nota1;
     double nota2;

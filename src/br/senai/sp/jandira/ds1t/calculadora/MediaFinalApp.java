@@ -1,8 +1,8 @@
 package br.senai.sp.jandira.ds1t.calculadora;
 
-import br.senai.sp.jandira.ds1t.calculadora.model.Calculadora;
+import br.senai.sp.jandira.ds1t.calculadora.model.Aluno;
 
-public class CalculadoraApp {
+public class MediaFinalApp {
     public static void main(String[] args) {
         System.out.println("Inicializando o sistema...");
         System.out.println("---------------------------");
@@ -10,7 +10,7 @@ public class CalculadoraApp {
         System.out.println("---------------------------");
 
 
-        Calculadora inicializador = new Calculadora();
+        Aluno inicializador = new Aluno();
 
         inicializador.inserirDados();
 
