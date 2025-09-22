@@ -43,16 +43,17 @@ public class Aluno {
     }
     public void definirSituacaoAluno(){
         if (resultadoMediaNotas >= 5.0){
-            situacaoAluno = "Aprovado";
-        }
-        else {
-            situacaoAluno = "Reprovado";
+            situacaoAluno = "Aprovado(a)";
+        } else if (resultadoMediaNotas < 3.0) {
+            situacaoAluno = "Reprovado(a)";
+        } else {
+            situacaoAluno = " em Recuperação";
         }
         exibirResultado();
     }
     public void exibirResultado(){
         System.out.println("Média do aluno(a): " + resultadoMediaNotas);
-        System.out.println("Resultado: O aluno(a) " + nomeDoAluno + " está " + situacaoAluno + "(a)");
+        System.out.println("Resultado: O aluno(a) " + nomeDoAluno + " está " + situacaoAluno );
     }
 
 }
